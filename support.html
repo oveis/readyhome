@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReadyHome Support</title>
+<meta name="description" content="Help and FAQ for ReadyHome, the offline emergency-preparedness app.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--fg:#1d1d1f;--muted:#5f6368;--bg:#fff;--card:#f5f5f7;--accent:#c4621d;--line:#e3e3e8}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f7;--muted:#a1a1aa;--bg:#111113;--card:#1c1c1f;--accent:#f0a05a;--line:#2c2c30}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans KR","Noto Sans SC","Noto Sans TC",sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header.site{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:24px}
+header.site img{width:48px;height:48px;border-radius:11px}
+header.site a{color:var(--fg);text-decoration:none;font-weight:600;font-size:20px}
+nav{margin-left:auto;font-size:15px}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+@media (max-width:480px){nav{margin-left:0;flex-basis:100%}nav a{margin:0 16px 0 0}}
+:lang(ko){word-break:keep-all}
+nav a[aria-current]{color:var(--fg);font-weight:600}
+h1{font-size:32px;line-height:1.2;margin:8px 0 16px}
+h2{font-size:22px;margin:36px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 4px}
+a{color:var(--accent)}
+blockquote{margin:16px 0;padding:12px 16px;background:var(--card);border-left:4px solid var(--accent);border-radius:6px}
+blockquote p{margin:0}
+ul{padding-left:22px}
+.langs{font-size:15px;color:var(--muted)}
+.langs a{margin-right:10px}
+section.tr{background:var(--card);border-radius:10px;padding:4px 18px 12px;margin:16px 0}
+section.tr h3{margin-top:14px}
+footer{margin-top:48px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header class="site">
+<img src="icon.png" alt="" width="48" height="48">
+<a href="index.html">ReadyHome</a>
+<nav><a href="index.html">Home</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<h1>ReadyHome Support</h1>
+<p>ReadyHome helps US households see how many days they can last without
+power, water, or gas, and what to stock next.</p>
+<p><strong>Contact:</strong> readyhome.app.help@gmail.com — we usually reply within a few days.
+Please include your iPhone model, iOS version, and the app version
+(iOS Settings → General → iPhone Storage → ReadyHome).</p>
+<blockquote>
+<p><strong>In an emergency, call 911.</strong> ReadyHome is a planning aid. It is not a
+substitute for emergency services or official alerts.</p>
+</blockquote>
+<h2>Frequently asked questions</h2>
+<h3>How does ReadyHome calculate "days covered"?</h3>
+<p>For each need — water, food, power, heat, cooking, sanitation, medical, and
+communication — the app compares what you have against what your household
+uses per day. Defaults follow public guidance where it exists (for example,
+1 gallon of water per person per day from the CDC and Ready.gov). Where no
+official number exists, the app uses a stated assumption you can change in
+<strong>Settings → App assumptions</strong>.</p>
+<h3>What do the scenarios change?</h3>
+<p>Scenarios (power outage, water outage, gas outage, earthquake, evacuation)
+change which supplies count. For example, a supply that needs electricity
+doesn't count during a power outage, and only go-bag items count during an
+evacuation.</p>
+<h3>Does the app need the internet?</h3>
+<p>No. Everything works offline. The only optional network request is a
+product-name lookup on Open Food Facts when you photograph a barcode that
+isn't already saved; only the barcode number is sent. See the
+<a href="privacy.html">Privacy Policy</a>.</p>
+<h3>Do I need an account?</h3>
+<p>No. There is no sign-in and no server. Your data stays on your iPhone.</p>
+<h3>How do I move my data to a new iPhone?</h3>
+<p>Open <strong>Settings → Backup &amp; export → Export JSON</strong>, save the file (for
+example to Files or AirDrop it), then on the new iPhone use
+<strong>Import JSON…</strong> on the same screen. Importing replaces everything in the
+app on that phone. Product photos are not included in the backup.</p>
+<h3>Can I print my plan?</h3>
+<p>Yes. <strong>Settings → Backup &amp; export → Build PDF</strong> creates a one-page summary
+you can print or save, useful when your phone's battery is dead.</p>
+<h3>I'm not getting reminders.</h3>
+<p>Check <strong>iOS Settings → Notifications → ReadyHome</strong> and make sure
+notifications are allowed, then check which reminders are on in
+<strong>ReadyHome → Settings → Notifications</strong>. Changes take effect the next
+time you open the app.</p>
+<h3>How do I change the language?</h3>
+<p><strong>Settings → App language.</strong> You can follow your device language or pick
+English, Spanish, Filipino, Korean, Vietnamese, or Chinese (Simplified or
+Traditional) without restarting.</p>
+<h3>Why are the guides in English?</h3>
+<p>Scenario guides include safety warnings (such as carbon monoxide and bleach
+use). We only publish translations of safety warnings after native-speaker
+review or from official translated sources, so guides are English-only for
+now. The rest of the app is fully translated.</p>
+<h3>Can I use US units?</h3>
+<p>Yes. <strong>Settings → Units</strong> switches between gallons/quarts and liters, and
+°F and °C. Data is stored in metric so values stay consistent across
+backups.</p>
+<h3>How do I delete my data?</h3>
+<p>Delete any item from its list, use <strong>Settings → Reset onboarding</strong> to clear
+your household setup, or delete the app to remove all of its data.</p>
+<h2>Known issues (version 1.0)</h2>
+<ul>
+<li>When you import a JSON backup, every medication is assigned to the first
+  person in the list. Reassign them in <strong>Plan → Medications</strong> after
+  importing. A fix is planned for 1.0.1.</li>
+<li>Units for catalog items (such as "can" or "bottle") are shown in English
+  in all languages.</li>
+</ul>
+<h2>About</h2>
+<p>ReadyHome is an independent app and is not affiliated with FEMA, the CDC,
+NOAA, or any government agency.</p>
+<p><a href="privacy.html">Privacy Policy</a></p><h2 id="translations">Help in other languages</h2>
+<p class="langs"><a href="#es">Español</a> <a href="#fil">Filipino</a> <a href="#ko">한국어</a> <a href="#vi">Tiếng Việt</a> <a href="#zh-Hans">简体中文</a> <a href="#zh-Hant">繁體中文</a></p>
+<section class="tr" id="es" lang="es"><h3>Español</h3><p><strong>Ayuda.</strong> Escríbenos a <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a> (puedes escribir en español). En una emergencia real, llama al 911. La app funciona sin internet y no requiere cuenta. Para pasar tus datos a otro iPhone: Ajustes → Copia y exportación → Exportar JSON, y en el nuevo iPhone, Importar JSON…. Por ahora, las guías de escenarios están solo en inglés.</p></section>
+<section class="tr" id="fil" lang="fil"><h3>Filipino</h3><p><strong>Tulong.</strong> Mag-email sa <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a>. Sa totoong emergency, tumawag sa 911. Gumagana ang app nang walang internet at hindi kailangan ng account. Para ilipat ang data sa bagong iPhone: Mga Setting → Backup at export → I-export ang JSON, at sa bagong iPhone, Mag-import ng JSON…. Sa ngayon, nasa Ingles lang ang mga gabay sa sitwasyon.</p></section>
+<section class="tr" id="ko" lang="ko"><h3>한국어</h3><p><strong>도움말.</strong> <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a>으로 문의해 주세요(한국어 가능). 실제 응급 상황에서는 911에 전화하세요. 앱은 인터넷 없이 작동하며 계정이 필요 없습니다. 새 iPhone으로 옮기려면 설정 → 백업 및 내보내기 → JSON 내보내기 후, 새 iPhone에서 JSON 가져오기…를 사용하세요. 상황별 안내는 현재 영어로만 제공됩니다.</p></section>
+<section class="tr" id="vi" lang="vi"><h3>Tiếng Việt</h3><p><strong>Hỗ trợ.</strong> Gửi email đến <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a>. Trong trường hợp khẩn cấp thật sự, hãy gọi 911. Ứng dụng hoạt động không cần internet và không cần tài khoản. Để chuyển dữ liệu sang iPhone mới: Cài đặt → Sao lưu &amp; xuất → Xuất JSON, rồi trên iPhone mới chọn Nhập JSON…. Hiện hướng dẫn theo tình huống chỉ có bằng tiếng Anh.</p></section>
+<section class="tr" id="zh-Hans" lang="zh-Hans"><h3>简体中文</h3><p><strong>帮助。</strong>请发送邮件至 <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a>。发生真实紧急情况时，请拨打 911。本应用无需联网，也无需账号。迁移到新 iPhone：设置 → 备份与导出 → 导出 JSON，然后在新 iPhone 上选择导入 JSON…。场景指南目前仅提供英文版。</p></section>
+<section class="tr" id="zh-Hant" lang="zh-Hant"><h3>繁體中文</h3><p><strong>說明。</strong>請寄送電子郵件至 <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a>。發生真實緊急情況時，請撥打 911。本 App 無需連網，也無需帳號。轉移到新 iPhone：設定 → 備份與匯出 → 匯出 JSON，然後在新 iPhone 上選擇匯入 JSON…。情境指南目前僅提供英文版。</p></section>
+<footer>© 2026 ReadyHome · <a href="mailto:readyhome.app.help@gmail.com">readyhome.app.help@gmail.com</a><br>
+ReadyHome is an independent app and is not affiliated with FEMA, the CDC, NOAA, or any government agency.</footer>
+</main>
+</body>
+</html>
