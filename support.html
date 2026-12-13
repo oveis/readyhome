@@ -45,8 +45,8 @@ footer{margin-top:48px;font-size:14px;color:var(--muted)}
 <p>ReadyHome helps US households see how many days they can last without
 power, water, or gas, and what to stock next.</p>
 <p><strong>Contact:</strong> readyhome.app.help@gmail.com — we usually reply within a few days.
-Please include your iPhone model, iOS version, and the app version
-(iOS Settings → General → iPhone Storage → ReadyHome).</p>
+Please include your device model, iOS or iPadOS version, and the app version
+(Settings → General → iPhone or iPad Storage → ReadyHome).</p>
 <blockquote>
 <p><strong>In an emergency, call 911.</strong> ReadyHome is a planning aid. It is not a
 substitute for emergency services or official alerts.</p>
@@ -65,17 +65,23 @@ change which supplies count. For example, a supply that needs electricity
 doesn't count during a power outage, and only go-bag items count during an
 evacuation.</p>
 <h3>Does the app need the internet?</h3>
-<p>No. Everything works offline. The only optional network request is a
+<p>Inventory and guides work offline. Optional iCloud sync, family sharing and product lookup use the internet. The app performs a
 product-name lookup on Open Food Facts when you photograph a barcode that
 isn't already saved; only the barcode number is sent. See the
 <a href="privacy.html">Privacy Policy</a>.</p>
 <h3>Do I need an account?</h3>
-<p>No. There is no sign-in and no server. Your data stays on your iPhone.</p>
-<h3>How do I move my data to a new iPhone?</h3>
+<p>No ReadyHome account is required. Optional inventory sync requires the same iCloud account on your devices. Family sharing requires an iCloud account for each participant.</p>
+
+<h3>How does family sharing work?</h3>
+<p>Open Plan → Family inventory to choose supplies and optionally include product photos. Creating the inventory uploads a separate copy to iCloud. Use Invite or manage access to invite people, set viewing or editing permissions, remove participants or stop sharing. Participants can leave through the participants menu. Leaving can keep an invitation active. To prevent rejoining through that invitation, the owner should remove the participant. Shared quantities do not change your personal dashboard. Open Family inventory while online to retry pending changes. If someone changed the same item, compare both quantities. Discard your change to keep the shared value, or confirm that you want to use your quantity instead.</p>
+
+<p>Create separate family inventories for Home and Go-bag to invite different people. The owner can limit a combined inventory to one location. This removes the other location’s items, shopping requests and history for everyone in that share. It cannot erase earlier copies.</p>
+
+<p>Open Shared shopping list in a family inventory to request an item. Marking a purchase adds it to family stock and records the change. If the original item has an expiration date, the new purchase is a separate lot without a date. The most recent 100 shopping changes are shared. Shopping changes require a connection.</p>
+<h3>How do I move my data to a new iPhone or iPad?</h3>
 <p>Open <strong>Settings → Backup &amp; export → Export JSON</strong>, save the file (for
-example to Files or AirDrop it), then on the new iPhone use
-<strong>Import JSON…</strong> on the same screen. Importing replaces everything in the
-app on that phone. Product photos are not included in the backup.</p>
+example to Files or AirDrop it), then on the new device use
+<strong>Import JSON…</strong> on the same screen. Turn off inventory sync before importing. An import replaces household records on that phone. New JSON backups include product photos and medication records. Older backups with ambiguous medication ownership cannot be imported.</p>
 <h3>Can I print my plan?</h3>
 <p>Yes. <strong>Settings → Backup &amp; export → Build PDF</strong> creates a one-page summary
 you can print or save, useful when your phone's battery is dead.</p>
@@ -98,16 +104,7 @@ now. The rest of the app is fully translated.</p>
 °F and °C. Data is stored in metric so values stay consistent across
 backups.</p>
 <h3>How do I delete my data?</h3>
-<p>Delete any item from its list, use <strong>Settings → Reset onboarding</strong> to clear
-your household setup, or delete the app to remove all of its data.</p>
-<h2>Known issues (version 1.0)</h2>
-<ul>
-<li>When you import a JSON backup, every medication is assigned to the first
-  person in the list. Reassign them in <strong>Plan → Medications</strong> after
-  importing. A fix is planned for 1.0.1.</li>
-<li>Units for catalog items (such as "can" or "bottle") are shown in English
-  in all languages.</li>
-</ul>
+<p>Delete individual items in the app. If you use iCloud, wait for sync to finish before disabling it. Removing the app does not erase exported files or iCloud records.</p>
 <h2>About</h2>
 <p>ReadyHome is an independent app and is not affiliated with FEMA, the CDC,
 NOAA, or any government agency.</p>
