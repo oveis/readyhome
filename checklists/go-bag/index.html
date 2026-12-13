@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go bag checklist | ReadyHome</title><meta name="description" content="Pack a bag you can carry and keep it near the exit.">
+<link rel="canonical" href="https://oveis.github.io/readyhome/checklists/go-bag/">
+<link rel="alternate" hreflang="en" href="https://oveis.github.io/readyhome/checklists/go-bag/">
+<link rel="alternate" hreflang="ko" href="https://oveis.github.io/readyhome/ko/checklists/go-bag/">
+<link rel="alternate" hreflang="es" href="https://oveis.github.io/readyhome/es/checklists/go-bag/">
+<link rel="alternate" hreflang="fil" href="https://oveis.github.io/readyhome/fil/checklists/go-bag/">
+<link rel="alternate" hreflang="vi" href="https://oveis.github.io/readyhome/vi/checklists/go-bag/">
+<link rel="alternate" hreflang="zh-Hans" href="https://oveis.github.io/readyhome/zh-Hans/checklists/go-bag/">
+<link rel="alternate" hreflang="zh-Hant" href="https://oveis.github.io/readyhome/zh-Hant/checklists/go-bag/">
+<link rel="alternate" hreflang="ja" href="https://oveis.github.io/readyhome/ja/checklists/go-bag/">
+<link rel="alternate" hreflang="x-default" href="https://oveis.github.io/readyhome/checklists/go-bag/">
+
+<meta property="og:type" content="website"><meta property="og:title" content="Go bag checklist | ReadyHome"><meta property="og:description" content="Pack a bag you can carry and keep it near the exit."><meta property="og:url" content="https://oveis.github.io/readyhome/checklists/go-bag/"><meta property="og:image" content="https://oveis.github.io/readyhome/icon.png">
+<link rel="icon" href="../../icon.png"><link rel="stylesheet" href="../../site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Go bag checklist","inLanguage":"en","url":"https://oveis.github.io/readyhome/checklists/go-bag/","description":"Pack a bag you can carry and keep it near the exit.","citation":["https://www.redcross.org/content/dam/redcross/uncategorized/11/redcrossprepareguide.pdf"]}</script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="../../"><img width="40" height="40" alt="" src="../../icon.png">ReadyHome</a>
+<nav><a  href="../../tools/">Free tools</a><a aria-current="location" href="../../checklists/">Checklists</a><a  href="../../guides/">Safety guides</a></nav>
+<details><summary>◎ English ▾</summary><div><a lang="en" href="../../checklists/go-bag/">English</a><a lang="ko" href="../../ko/checklists/go-bag/">한국어</a><a lang="es" href="../../es/checklists/go-bag/">Español</a><a lang="fil" href="../../fil/checklists/go-bag/">Filipino</a><a lang="vi" href="../../vi/checklists/go-bag/">Tiếng Việt</a><a lang="zh-Hans" href="../../zh-Hans/checklists/go-bag/">简体中文</a><a lang="zh-Hant" href="../../zh-Hant/checklists/go-bag/">繁體中文</a><a lang="ja" href="../../ja/checklists/go-bag/">日本語</a></div></details></header>
+<main id="main"><article><a href="../../checklists/">← Checklists</a><h1>Go bag checklist</h1><p class="lead">Pack a bag you can carry and keep it near the exit.</p>
+  <a class="btn" download href="../../downloads/en.pdf">↓ Download PDF</a><button data-print>Print / Save PDF</button><div class="list"><output>0 / 8</output><button>Start over</button><label><input type="checkbox">Bottled water and ready-to-eat snacks</label><label><input type="checkbox">Daily medicines and medication list</label><label><input type="checkbox">Copies of ID, cash and keys</label><label><input type="checkbox">Phone cable and charged power bank</label><label><input type="checkbox">Headlamp and spare batteries</label><label><input type="checkbox">Change of clothes and rain gear</label><label><input type="checkbox">Hygiene items and first aid kit</label><label><input type="checkbox">Paper map, contacts and pet essentials</label></div>
+  <p class="sources">Sources · <a href="https://www.redcross.org/content/dam/redcross/uncategorized/11/redcrossprepareguide.pdf">American Red Cross (PDF)</a> </p></article>
+  <section><h2>Checklists</h2><div class="grid g1"><a class="card" href="../../checklists/emergency/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v11h14V10M9 15l2 2 4-5"/></svg><strong>Home emergency checklist</strong><span>Check your shelves and agree on a meeting place.</span></a></div></section></main>
+<aside><div><strong>Free for iPhone</strong><p>Track supplies, get expiration reminders and keep your household plan on your iPhone. No account or ads.</p></div><a class="btn" href="https://apps.apple.com/app/id6844372027">Get ReadyHome <span aria-hidden="true">↗</span></a></aside>
+<footer><p>Follow local alerts. In immediate danger, call local emergency services.</p>© ReadyHome · <a href="../../support.html">Support</a> · <a href="../../privacy.html">Privacy</a></footer>
+<script>const standards={"water":{"unit":"liter","perPersonPerDay":3.785,"source":"cdc","perPetPerDay":3.785,"petSource":"wa_emd","extraNeedMultiplier":1.5,"extraNeedSource":"app_assumption","rotationDays":180,"rotationSource":"cdc"},"food":{"unit":"kcal","perAdultPerDay":2000,"perChildPerDay":1400,"source":"app_assumption","noCookShareMin":0.5,"noCookSource":"app_assumption","fridgeSafeHoursClosed":4,"fridgeSource":"ready_gov"},"power":{"unit":"hour","lightHoursPerDay":6,"phoneChargesPerPhonePerDay":1,"source":"app_assumption"}}
+const form = document.querySelector('form')
+if (form) {
+  const field = key => form.elements.namedItem(key)
+  const num = key => field(key)?.valueAsNumber || 0
+  const format = new Intl.NumberFormat(document.documentElement.lang)
+  const output = document.querySelector('output')
+  function update() {
+    const people = num('adult') + num('child') + num('baby')
+    const valid = people > 0 && form.matches(':valid')
+    form.querySelector('.error').hidden = valid
+    output.hidden = !valid
+    if (!valid) return
+    const days = field('days') ? Number(field('days').value) : 3
+    const gallons = days * (people + num('pet')) * (field('extra')?.checked ? standards.water.extraNeedMultiplier : 1)
+    const food = days * (num('adult') * standards.food.perAdultPerDay + num('child') * standards.food.perChildPerDay)
+    const values = [
+      format.format(gallons) + ' US gal · ' + format.format(Math.ceil(gallons * standards.water.perPersonPerDay * 100 - 1e-7) / 100) + ' L',
+      format.format(food) + ' kcal', format.format(food * standards.food.noCookShareMin) + ' kcal',
+      format.format(people * days * standards.power.lightHoursPerDay),
+      format.format(num('phone') * days * standards.power.phoneChargesPerPhonePerDay)
+    ]
+    output.querySelectorAll('b').forEach(b => b.textContent = values[b.dataset.index])
+  }
+  form.oninput = update
+  form.onsubmit = event => event.preventDefault()
+  form.onreset = () => setTimeout(update)
+  update()
+}
+const list = document.querySelector('.list')
+if (list) {
+  const boxes = [...list.querySelectorAll('input')]
+  const refresh = () => list.querySelector('output').textContent = boxes.filter(box => box.checked).length + ' / ' + boxes.length
+  list.onchange = refresh
+  list.querySelector('button').onclick = () => {
+    boxes.forEach(box => box.checked = false)
+    refresh()
+  }
+  refresh()
+}
+document.querySelectorAll('[data-print]').forEach(button => button.onclick = () => window.print())
+</script></body></html>
